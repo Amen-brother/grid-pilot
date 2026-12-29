@@ -1,0 +1,7 @@
+# Copy to MQL5\Files\GridPilot_symbols.csv to use. Blank cell = the EA's global input.
+# Symbols match by prefix, so XAUUSD also covers XAUUSDm / XAUUSD.r. Points are the symbol's points.
+# stepMode: fixed | atr      lotCalc: geometric | arithmetic
+symbol,stepMode,step,stepMult,minStep,levels,lotStart,lotCalc,lotStep,maxLot,tp,sl
+XAUUSD,atr,1.2,1.0,2000,4,,geometric,1.5,0.10,,
+EURUSD,fixed,150,1.2,,6,,arithmetic,0.01,0.20,,
+US30,atr,0.8,,,3,0.1,,,1.0,,
